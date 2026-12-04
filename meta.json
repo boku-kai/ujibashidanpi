@@ -1,0 +1,53 @@
+{
+ "id": "w067",
+ "repo": "ujibashidanpi",
+ "repository": "https://github.com/boku-kai/ujibashidanpi",
+ "title": "宇治橋断碑",
+ "writer": "",
+ "script": "楷書",
+ "era": "飛鳥",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Ujibashi_Danpi.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/9/90/Ujibashi_Danpi.jpg",
+   "width": 949,
+   "height": 1533,
+   "license": "Public domain",
+   "artist": "Hachiro Onoue",
+   "credit": "History of Japanese Calligraphy",
+   "description": "Ujibashi Danpi, owned by Hashi-dera Temple in Kyoto",
+   "date": "Published on December 22, 1934"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w067",
+   "title": "宇治橋断碑 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Ujibashi_Danpi.jpg",
+   "credit": "Wikimedia Commons 「Ujibashi Danpi.jpg」 Hachiro Onoue / Public domain",
+   "frames": [
+    {
+     "file": "books/cm-w067/images/001.jpg",
+     "thumb": "books/cm-w067/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 949,
+     "height": 1533,
+     "rect": [
+      175,
+      190,
+      565,
+      1343
+     ]
+    }
+   ]
+  }
+ ]
+}
